@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6E3482"/>
+      <stop offset="100%" stop-color="#49225B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" rx="32" fill="url(#bg5)"/>
+  <rect x="130" y="95" width="540" height="350" rx="22" fill="#E7DBEF"/>
+  <rect x="170" y="135" width="140" height="90" rx="12" fill="#FFFFFF"/>
+  <rect x="330" y="135" width="140" height="90" rx="12" fill="#FFFFFF"/>
+  <rect x="490" y="135" width="140" height="90" rx="12" fill="#FFFFFF"/>
+  <rect x="170" y="245" width="460" height="100" rx="14" fill="#A56ABD" fill-opacity="0.35"/>
+  <rect x="80" y="425" width="640" height="22" rx="11" fill="#A56ABD"/>
+  <text x="400" y="505" text-anchor="middle" fill="#F5EBFA" font-family="sans-serif" font-size="22" font-weight="700">BUILDING 2 · EZY CONNECT AT OMR</text>
+</svg>

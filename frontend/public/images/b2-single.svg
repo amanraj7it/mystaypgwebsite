@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <rect width="800" height="560" rx="32" fill="#F5EBFA"/>
+  <rect x="90" y="80" width="620" height="380" rx="26" fill="#FFFFFF" stroke="#E7DBEF" stroke-width="4"/>
+  <rect x="140" y="150" width="260" height="220" rx="18" fill="#6E3482"/>
+  <rect x="160" y="170" width="110" height="55" rx="10" fill="#F5EBFA"/>
+  <rect x="440" y="150" width="220" height="120" rx="16" fill="#E7DBEF"/>
+  <rect x="470" y="175" width="160" height="70" rx="10" fill="#49225B"/>
+  <rect x="440" y="300" width="220" height="70" rx="16" fill="#A56ABD" fill-opacity="0.3"/>
+  <text x="400" y="505" text-anchor="middle" fill="#49225B" font-family="sans-serif" font-size="22" font-weight="700">PRIVATE SINGLE STUDIO &amp; WFH DESK</text>
+</svg>

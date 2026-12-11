@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-brand-50 text-brand-950 font-sans antialiased;
+    min-width: 320px;
+  }
+
+  h1, h2, h3, h4 {
+    @apply text-brand-950 font-semibold;
+  }
+
+  ::selection {
+    color: #F5EBFA;
+    background: #6E3482;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white border border-brand-100 rounded-[1.75rem] shadow-lg;
+    box-shadow: 0 14px 36px rgba(73, 34, 91, 0.08);
+  }
+
+  .btn-primary {
+    @apply text-white font-semibold px-4 py-2.5 rounded-full transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+    background: linear-gradient(135deg, #49225B, #6E3482);
+    box-shadow: 0 8px 20px rgba(73, 34, 91, 0.16);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: linear-gradient(135deg, #6E3482, #A56ABD);
+    box-shadow: 0 10px 24px rgba(73, 34, 91, 0.22);
+  }
+
+  .btn-secondary {
+    @apply bg-brand-100 text-brand-950 hover:bg-brand-400 hover:text-white font-semibold px-4 py-2.5 rounded-full transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .input-field {
+    @apply w-full bg-brand-50 border border-brand-100 rounded-2xl px-4 py-3 text-sm text-brand-950 placeholder:text-brand-400 focus:outline-none focus:ring-2 focus:ring-brand-400/40 focus:border-brand-400 transition-colors;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5EBFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #A56ABD;
+  border: 3px solid #F5EBFA;
+  border-radius: 999px;
+}

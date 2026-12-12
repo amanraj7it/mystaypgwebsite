@@ -13,14 +13,15 @@ venv/
 
 # Node
 node_modules/
-frontend/dist/
+**/node_modules/
+**/dist/
+**/.venv/
 
 # Local data and uploaded documents
 *.sqlite
 *.sqlite3
 *.db
 uploads/
-backend/uploads/
 
 # Editor and OS files
 .vscode/

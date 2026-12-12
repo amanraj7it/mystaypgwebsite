@@ -3,7 +3,7 @@
 
 export const PHONE = '+91 98416 47318'
 export const PHONE_SECONDARY = '+91 73972 23436'
-export const PORTAL_URL = import.meta.env.VITE_PORTAL_URL || 'http://localhost:5173/login'
+export const PORTAL_URL = import.meta.env.VITE_PORTAL_URL || '/portal/login'
 
 export const WHATSAPP = '919841647318'
 export const WHATSAPP_SECONDARY = '917397223436'

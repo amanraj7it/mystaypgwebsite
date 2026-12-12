@@ -182,7 +182,7 @@ function AnimatedRoutes() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/portal">
       <ToastProvider>
         <AuthProvider>
           <PropertyScopeProvider>

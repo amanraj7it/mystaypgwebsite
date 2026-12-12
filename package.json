@@ -1,0 +1,29 @@
+{
+  "name": "mystaypg",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "website/frontend",
+    "portal/frontend"
+  ],
+  "scripts": {
+    "build:website": "npm run build --workspace=website/frontend",
+    "build:portal": "npm run build --workspace=portal/frontend",
+    "build": "npm run build:website && npm run build:portal",
+    "dev": "npm run build && node server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.15.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11"
+  }
+}

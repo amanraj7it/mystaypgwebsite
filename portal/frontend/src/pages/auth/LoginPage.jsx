@@ -4,7 +4,7 @@ import { ArrowLeft, Building2, Lock, Mail } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
 import { useToast } from '../../context/ToastContext'
 
-const WEBSITE_URL = import.meta.env.VITE_WEBSITE_URL || 'http://localhost:5174'
+const WEBSITE_URL = import.meta.env.VITE_WEBSITE_URL || '/'
 
 const DEMO_ACCOUNTS = [
   { label: 'Owner', email: 'owner@stayease.com', password: 'ChangeMe@123' },
